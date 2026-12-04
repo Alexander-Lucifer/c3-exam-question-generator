@@ -1,0 +1,19 @@
+[
+  {"id": "OS-01", "course": "Operating Systems", "subtopics": "Process states, process control block", "topic": "Process states", "bloom_level": "Remember", "type": "MCQ", "marks": 2},
+  {"id": "OS-02", "course": "Operating Systems", "subtopics": "Deadlock, deadlock prevention strategies", "topic": "Deadlock prevention", "bloom_level": "Understand", "type": "Short Answer", "marks": 5},
+  {"id": "OS-03", "course": "Operating Systems", "subtopics": "Banker's algorithm, safe state, resource allocation", "topic": "Banker's algorithm", "bloom_level": "Apply", "type": "Numerical", "marks": 10},
+  {"id": "OS-04", "course": "Operating Systems", "subtopics": "Thrashing, page fault frequency, working set", "topic": "Thrashing diagnosis", "bloom_level": "Analyze", "type": "Case Study", "marks": 10},
+  {"id": "OS-05", "course": "Operating Systems", "subtopics": "CPU scheduling algorithms, FCFS, SJF, Round Robin", "topic": "Scheduling algorithm comparison", "bloom_level": "Evaluate", "type": "Analytical", "marks": 10},
+  {"id": "DBMS-01", "course": "Database Management Systems", "subtopics": "Normal forms 1NF, 2NF, 3NF", "topic": "Normal forms", "bloom_level": "Remember", "type": "MCQ", "marks": 2},
+  {"id": "DBMS-02", "course": "Database Management Systems", "subtopics": "ACID properties, transactions", "topic": "ACID properties", "bloom_level": "Understand", "type": "Short Answer", "marks": 5},
+  {"id": "DBMS-03", "course": "Database Management Systems", "subtopics": "Query optimization, indexes, execution plans", "topic": "Query optimization", "bloom_level": "Apply", "type": "Numerical", "marks": 10},
+  {"id": "DBMS-04", "course": "Database Management Systems", "subtopics": "Deadlock detection, wait-for graph", "topic": "Deadlock detection", "bloom_level": "Analyze", "type": "Case Study", "marks": 10},
+  {"id": "DBMS-05", "course": "Database Management Systems", "subtopics": "Schema design, ER to relational mapping", "topic": "Schema design", "bloom_level": "Create", "type": "Analytical", "marks": 10},
+  {"id": "CN-01", "course": "Computer Networks", "subtopics": "TCP/IP model, OSI layers", "topic": "TCP/IP layers", "bloom_level": "Remember", "type": "MCQ", "marks": 2},
+  {"id": "CN-02", "course": "Computer Networks", "subtopics": "Congestion control, slow start, congestion avoidance", "topic": "Congestion control", "bloom_level": "Understand", "type": "Short Answer", "marks": 5},
+  {"id": "CN-03", "course": "Computer Networks", "subtopics": "Subnetting, CIDR, VLSM", "topic": "Subnetting", "bloom_level": "Apply", "type": "Numerical", "marks": 10},
+  {"id": "DAA-01", "course": "Design & Analysis of Algorithms", "subtopics": "Algorithm selection, time complexity", "topic": "Algorithm selection", "bloom_level": "Evaluate", "type": "Analytical", "marks": 10},
+  {"id": "PE-01", "course": "Prompt Engineering", "subtopics": "Prompt chaining, few-shot, CoT", "topic": "Prompt chain design", "bloom_level": "Create", "type": "Case Study", "marks": 10},
+  {"id": "EDGE-01", "course": "Operating Systems", "subtopics": "Definition of a process", "topic": "Define a process", "bloom_level": "Evaluate", "type": "Analytical", "marks": 5},
+  {"id": "EDGE-02", "course": "Database Management Systems", "subtopics": "Normalization with multiple sub-parts", "topic": "Normalization with complex sub-parts", "bloom_level": "Analyze", "type": "Case Study", "marks": 7}
+]

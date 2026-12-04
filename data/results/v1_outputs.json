@@ -1,0 +1,1039 @@
+[
+  {
+    "case_id": "OS-01",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 0.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 0.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 0.66
+          }
+        ],
+        "total_marks": 2.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 0.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 0.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 0.66
+          }
+        ],
+        "total_marks": 2.0
+      }
+    }
+  },
+  {
+    "case_id": "OS-02",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      }
+    }
+  },
+  {
+    "case_id": "OS-03",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "OS-04",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "OS-05",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "DBMS-01",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 0.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 0.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 0.66
+          }
+        ],
+        "total_marks": 2.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 0.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 0.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 0.66
+          }
+        ],
+        "total_marks": 2.0
+      }
+    }
+  },
+  {
+    "case_id": "DBMS-02",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      }
+    }
+  },
+  {
+    "case_id": "DBMS-03",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "DBMS-04",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "DBMS-05",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "CN-01",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 0.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 0.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 0.66
+          }
+        ],
+        "total_marks": 2.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 0.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 0.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 0.66
+          }
+        ],
+        "total_marks": 2.0
+      }
+    }
+  },
+  {
+    "case_id": "CN-02",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      }
+    }
+  },
+  {
+    "case_id": "CN-03",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "DAA-01",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "PE-01",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 3.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 3.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 3.34
+          }
+        ],
+        "total_marks": 10.0
+      }
+    }
+  },
+  {
+    "case_id": "EDGE-01",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 1.67
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 1.67
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 1.66
+          }
+        ],
+        "total_marks": 5.0
+      }
+    }
+  },
+  {
+    "case_id": "EDGE-02",
+    "output": {
+      "initial_draft": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 2.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 2.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 2.34
+          }
+        ],
+        "total_marks": 7.0
+      },
+      "audit": {
+        "bloom_alignment_pass": true,
+        "bloom_justification": "v1 baseline: no reviewer check applied",
+        "ambiguity_issues": [],
+        "answer_accuracy_pass": true,
+        "marks_sum_valid": true,
+        "revision_applied": false
+      },
+      "final_output": {
+        "question_text": "Explain the key concepts of generic topic and demonstrate their application with an example.",
+        "bloom_level_target": "Understand",
+        "cognitive_verb_used": "Explain",
+        "answer_key": "A complete answer should define generic topic, describe its core principles, and provide a concrete worked example illustrating application.",
+        "marking_scheme": [
+          {
+            "step_number": 1,
+            "criterion": "Defines key concepts accurately",
+            "marks": 2.33
+          },
+          {
+            "step_number": 2,
+            "criterion": "Describes core principles clearly",
+            "marks": 2.33
+          },
+          {
+            "step_number": 3,
+            "criterion": "Provides a correct worked example",
+            "marks": 2.34
+          }
+        ],
+        "total_marks": 7.0
+      }
+    }
+  }
+]

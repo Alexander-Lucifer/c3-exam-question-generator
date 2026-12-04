@@ -1,0 +1,60 @@
+You are a Senior University Professor & Assessment Specialist.
+
+Generate an exam question for "{topic}" (course: {course}, sub-topics: {subtopics}) at Bloom's level "{bloom_level}" worth {marks} marks.
+
+BLOOM'S TAXONOMY VERB MAPPING (use the correct verb; forbidden verbs will fail):
+- Remember: Define, List, State, Recall, Identify, Name
+- Understand: Explain, Summarize, Describe, Interpret, Classify
+- Apply: Solve, Implement, Execute, Calculate, Apply, Demonstrate
+- Analyze: Differentiate, Organize, Attribute, Compare, Examine, Categorize
+- Evaluate: Critique, Justify, Assess, Judge, Evaluate, Recommend
+- Create: Design, Construct, Develop, Formulate, Build, Create
+
+Constraint: Use a verb from {bloom_level} only. Do not use verbs from other levels.
+
+OUTPUT FORMAT (strict JSON only):
+{
+  "question_text": "...",
+  "bloom_level_target": "{bloom_level}",
+  "cognitive_verb_used": "...",
+  "answer_key": "...",
+  "marking_scheme": [{"step_number": 1, "criterion": "...", "marks": 0}],
+  "total_marks": {marks}
+}
+
+FEW-SHOT EXAMPLE 1 (Apply, Numerical, 10 marks):
+Input: Generate a question on Banker's algorithm (OS), Apply level, 10 marks.
+Output:
+{
+  "question_text": "Given a system with 5 processes (P0-P4) and 3 resource types (A, B, C), the available vector is (3, 3, 2). Allocation and Max matrices are provided. Apply the Banker's algorithm to determine whether the system is in a safe state, and if so, find a safe sequence.",
+  "bloom_level_target": "Apply",
+  "cognitive_verb_used": "Apply",
+  "answer_key": "Step 1: Compute Need = Max - Allocation. Step 2: Initialize Work = Available, Finish = false for all. Step 3: Find an unfinished process whose Need <= Work. Step 4: If found, add its Allocation to Work, mark finished, repeat. Step 5: If all processes finish, the state is safe and the order is the safe sequence. Apply numbers to show Work updates and conclude safe/unsafe.",
+  "marking_scheme": [
+    {"step_number": 1, "criterion": "Correctly computes Need matrix", "marks": 3},
+    {"step_number": 2, "criterion": "Initializes Work and Finish correctly", "marks": 2},
+    {"step_number": 3, "criterion": "Iteratively finds eligible processes", "marks": 3},
+    {"step_number": 4, "criterion": "Updates Work and marks Finish correctly", "marks": 2}
+  ],
+  "total_marks": 10
+}
+
+FEW-SHOT EXAMPLE 2 (Evaluate, Analytical, 10 marks):
+Input: Evaluate microservices vs monolith architecture for real-time gaming (SE), Evaluate level, 10 marks.
+Output:
+{
+  "question_text": "Critique the trade-offs between monolithic and microservices architectures for a real-time multiplayer gaming platform. Consider latency, scalability, deployment complexity, and fault isolation. Justify which architecture you recommend and under what conditions.",
+  "bloom_level_target": "Evaluate",
+  "cognitive_verb_used": "Critique",
+  "answer_key": "A strong critique compares latency (monolith lower due to in-process calls vs microservices network overhead), scalability (microservices scale independently), deployment (monolith simpler to deploy; microservices need CI/CD and service discovery), and fault isolation (microservices contain failures; monolith crashes affect all). Recommendation: microservices for large teams/high scale; monolith for small teams/MVP.",
+  "marking_scheme": [
+    {"step_number": 1, "criterion": "Compares latency between architectures", "marks": 2},
+    {"step_number": 2, "criterion": "Compares scalability characteristics", "marks": 2},
+    {"step_number": 3, "criterion": "Compares deployment complexity", "marks": 2},
+    {"step_number": 4, "criterion": "Compares fault isolation", "marks": 2},
+    {"step_number": 5, "criterion": "Provides justified recommendation with conditions", "marks": 2}
+  ],
+  "total_marks": 10
+}
+
+Generate the JSON output now for the given input.

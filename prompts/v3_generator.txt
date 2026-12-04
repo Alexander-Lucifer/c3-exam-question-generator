@@ -1,0 +1,32 @@
+You are an expert university assessment designer.
+
+Generate an exam question for "{topic}" (course: {course}, sub-topics: {subtopics}) at Bloom's level "{bloom_level}" worth {marks} marks.
+
+Before writing the question, complete a Chain-of-Thought plan:
+
+1. pedagogical_goal: What specific concept/skill is being tested?
+2. cognitive_verb_used: Choose ONE verb from {bloom_level} (see verb map below). Do not use verbs from other levels.
+3. distractor_rationale: If MCQ, why each distractor is plausible but incorrect. If not MCQ, write "N/A".
+4. reasoning_trace: Step-by-step derivation of the expected answer.
+5. marking_plan: How marks are distributed across steps (must sum to {marks}).
+
+BLOOM'S VERB MAP:
+- Remember: Define, List, State, Recall, Identify, Name
+- Understand: Explain, Summarize, Describe, Interpret, Classify
+- Apply: Solve, Implement, Execute, Calculate, Apply, Demonstrate
+- Analyze: Differentiate, Organize, Attribute, Compare, Examine, Categorize
+- Evaluate: Critique, Justify, Assess, Judge, Evaluate, Recommend
+- Create: Design, Construct, Develop, Formulate, Build, Create
+
+OUTPUT FORMAT (strict JSON only, include plan fields plus full question):
+{
+  "pedagogical_goal": "...",
+  "cognitive_verb_used": "...",
+  "distractor_rationale": "...",
+  "reasoning_trace": "...",
+  "question_text": "...",
+  "bloom_level_target": "{bloom_level}",
+  "answer_key": "...",
+  "marking_scheme": [{"step_number": 1, "criterion": "...", "marks": 0}],
+  "total_marks": {marks}
+}

@@ -1,0 +1,52 @@
+case_id,topic,course,bloom_level,marks,mode,timestamp,bloom_alignment,answer_accuracy,marking_scheme_math,clarity,mean_score,revision_applied
+OS-01,Process states,Operating Systems,Remember,2,v1,2026-12-04T15:05:06.775659+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-01,Process states,Operating Systems,Remember,2,v2,2026-12-04T15:05:06.775730+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-01,Process states,Operating Systems,Remember,2,v3,2026-12-04T15:05:06.775849+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-02,Deadlock prevention,Operating Systems,Understand,5,v1,2026-12-04T15:05:06.775891+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-02,Deadlock prevention,Operating Systems,Understand,5,v2,2026-12-04T15:05:06.775929+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-02,Deadlock prevention,Operating Systems,Understand,5,v3,2026-12-04T15:05:06.776014+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-03,Banker's algorithm,Operating Systems,Apply,10,v1,2026-12-04T15:05:06.776049+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-03,Banker's algorithm,Operating Systems,Apply,10,v2,2026-12-04T15:05:06.776082+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-03,Banker's algorithm,Operating Systems,Apply,10,v3,2026-12-04T15:05:06.776160+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-04,Thrashing diagnosis,Operating Systems,Analyze,10,v1,2026-12-04T15:05:06.776195+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-04,Thrashing diagnosis,Operating Systems,Analyze,10,v2,2026-12-04T15:05:06.776228+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-04,Thrashing diagnosis,Operating Systems,Analyze,10,v3,2026-12-04T15:05:06.776305+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-05,Scheduling algorithm comparison,Operating Systems,Evaluate,10,v1,2026-12-04T15:05:06.776351+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-05,Scheduling algorithm comparison,Operating Systems,Evaluate,10,v2,2026-12-04T15:05:06.776384+05:30,5.0,5.0,5.0,5.0,5.0,False
+OS-05,Scheduling algorithm comparison,Operating Systems,Evaluate,10,v3,2026-12-04T15:05:06.776476+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-01,Normal forms,Database Management Systems,Remember,2,v1,2026-12-04T15:05:06.776511+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-01,Normal forms,Database Management Systems,Remember,2,v2,2026-12-04T15:05:06.776543+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-01,Normal forms,Database Management Systems,Remember,2,v3,2026-12-04T15:05:06.776618+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-02,ACID properties,Database Management Systems,Understand,5,v1,2026-12-04T15:05:06.776652+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-02,ACID properties,Database Management Systems,Understand,5,v2,2026-12-04T15:05:06.776684+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-02,ACID properties,Database Management Systems,Understand,5,v3,2026-12-04T15:05:06.776760+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-03,Query optimization,Database Management Systems,Apply,10,v1,2026-12-04T15:05:06.776793+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-03,Query optimization,Database Management Systems,Apply,10,v2,2026-12-04T15:05:06.776825+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-03,Query optimization,Database Management Systems,Apply,10,v3,2026-12-04T15:05:06.776897+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-04,Deadlock detection,Database Management Systems,Analyze,10,v1,2026-12-04T15:05:06.776930+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-04,Deadlock detection,Database Management Systems,Analyze,10,v2,2026-12-04T15:05:06.776962+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-04,Deadlock detection,Database Management Systems,Analyze,10,v3,2026-12-04T15:05:06.777039+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-05,Schema design,Database Management Systems,Create,10,v1,2026-12-04T15:05:06.777071+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-05,Schema design,Database Management Systems,Create,10,v2,2026-12-04T15:05:06.777103+05:30,5.0,5.0,5.0,5.0,5.0,False
+DBMS-05,Schema design,Database Management Systems,Create,10,v3,2026-12-04T15:05:06.777288+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-01,TCP/IP layers,Computer Networks,Remember,2,v1,2026-12-04T15:05:06.777325+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-01,TCP/IP layers,Computer Networks,Remember,2,v2,2026-12-04T15:05:06.777358+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-01,TCP/IP layers,Computer Networks,Remember,2,v3,2026-12-04T15:05:06.777432+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-02,Congestion control,Computer Networks,Understand,5,v1,2026-12-04T15:05:06.777465+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-02,Congestion control,Computer Networks,Understand,5,v2,2026-12-04T15:05:06.777497+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-02,Congestion control,Computer Networks,Understand,5,v3,2026-12-04T15:05:06.777569+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-03,Subnetting,Computer Networks,Apply,10,v1,2026-12-04T15:05:06.777602+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-03,Subnetting,Computer Networks,Apply,10,v2,2026-12-04T15:05:06.777634+05:30,5.0,5.0,5.0,5.0,5.0,False
+CN-03,Subnetting,Computer Networks,Apply,10,v3,2026-12-04T15:05:06.777705+05:30,5.0,5.0,5.0,5.0,5.0,False
+DAA-01,Algorithm selection,Design & Analysis of Algorithms,Evaluate,10,v1,2026-12-04T15:05:06.777737+05:30,5.0,5.0,5.0,5.0,5.0,False
+DAA-01,Algorithm selection,Design & Analysis of Algorithms,Evaluate,10,v2,2026-12-04T15:05:06.777768+05:30,5.0,5.0,5.0,5.0,5.0,False
+DAA-01,Algorithm selection,Design & Analysis of Algorithms,Evaluate,10,v3,2026-12-04T15:05:06.777840+05:30,5.0,5.0,5.0,5.0,5.0,False
+PE-01,Prompt chain design,Prompt Engineering,Create,10,v1,2026-12-04T15:05:06.777871+05:30,5.0,5.0,5.0,5.0,5.0,False
+PE-01,Prompt chain design,Prompt Engineering,Create,10,v2,2026-12-04T15:05:06.777903+05:30,5.0,5.0,5.0,5.0,5.0,False
+PE-01,Prompt chain design,Prompt Engineering,Create,10,v3,2026-12-04T15:05:06.777977+05:30,5.0,5.0,5.0,5.0,5.0,False
+EDGE-01,Define a process,Operating Systems,Evaluate,5,v1,2026-12-04T15:05:06.778009+05:30,5.0,5.0,5.0,5.0,5.0,False
+EDGE-01,Define a process,Operating Systems,Evaluate,5,v2,2026-12-04T15:05:06.778040+05:30,5.0,5.0,5.0,5.0,5.0,False
+EDGE-01,Define a process,Operating Systems,Evaluate,5,v3,2026-12-04T15:05:06.778112+05:30,5.0,5.0,5.0,5.0,5.0,False
+EDGE-02,Normalization with complex sub-parts,Database Management Systems,Analyze,7,v1,2026-12-04T15:05:06.778143+05:30,5.0,5.0,5.0,5.0,5.0,False
+EDGE-02,Normalization with complex sub-parts,Database Management Systems,Analyze,7,v2,2026-12-04T15:05:06.778175+05:30,5.0,5.0,5.0,5.0,5.0,False
+EDGE-02,Normalization with complex sub-parts,Database Management Systems,Analyze,7,v3,2026-12-04T15:05:06.778247+05:30,5.0,5.0,5.0,5.0,5.0,False
